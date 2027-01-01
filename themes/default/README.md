@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of AirPress" src="apercu.svg" width="480">
 
-Le thème de base : net, contrasté, vert signature. Polices du système, aucun chargement externe.
+The base theme: clean, high contrast, signature green. System fonts, nothing loaded from elsewhere.
 
 | | |
 |---|---|
@@ -14,6 +14,6 @@ Le thème de base : net, contrasté, vert signature. Polices du système, aucun 
 
 ### [2.0.0](2.0.0) · 31 December 2026
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

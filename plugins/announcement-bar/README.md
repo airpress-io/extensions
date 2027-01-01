@@ -1,6 +1,6 @@
-# Barre d'annonce
+# Announcement bar
 
-Affiche un message en bas du site et compte les clics. Plugin d'exemple : il montre un réglage, une route, un hook, un bloc, une page d'administration et un outil MCP.
+Shows a message at the bottom of the site and counts the clicks. An example plugin: a setting, a route, a hook, a block, an admin page and an MCP tool.
 
 | | |
 |---|---|

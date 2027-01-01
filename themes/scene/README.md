@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Scène" src="apercu.svg" width="480">
 
-Violet électrique et rose fuchsia sur fond sombre. Lignes en mouvement, centre plein écran.
+Concert hall, festival. Electric violet and fuchsia on a dark background. Lines in motion, full-screen centre.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Violet électrique et rose fuchsia sur fond sombre. Lignes en mouvement, centre 
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

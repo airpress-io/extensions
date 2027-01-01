@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Patte" src="apercu.svg" width="480">
 
-Vert forêt et terre cuite, formes rondes. Des bulles douces montent derrière l'accroche.
+Veterinary clinic. Forest green and terracotta, rounded shapes. Soft bubbles rise behind the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert forêt et terre cuite, formes rondes. Des bulles douces montent derrière l
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

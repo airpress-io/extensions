@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Studio" src="apercu.svg" width="480">
 
-Titres massifs, en-tête flottant et boutons ronds. Pour une agence, un produit, un portfolio.
+Bold headings, floating header and round buttons. For an agency, a product, a portfolio.
 
 | | |
 |---|---|
@@ -15,6 +15,6 @@ Titres massifs, en-tête flottant et boutons ronds. Pour une agence, un produit,
 
 ### [1.0.0](1.0.0) · 31 December 2026
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

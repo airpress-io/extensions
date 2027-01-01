@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Trait" src="apercu.svg" width="480">
 
-Quasi-noir et orange brûlé, grotesque en majuscules, boutons carrés. Des formes géométriques sobres flottent dans l'accroche centrée.
+Architect, interior designer. Near black and burnt orange, uppercase grotesque, square buttons. Sober geometric shapes float in the centred hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Quasi-noir et orange brûlé, grotesque en majuscules, boutons carrés. Des form
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

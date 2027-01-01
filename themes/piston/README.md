@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Piston" src="apercu.svg" width="480">
 
-Rouge technique et bleu ciel, mode sombre par défaut, typographie industrielle. Des anneaux métalliques évoquent la mécanique de précision.
+Garage, body shop. Technical red and sky blue, dark mode, industrial type. Metal rings suggest precision mechanics.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Rouge technique et bleu ciel, mode sombre par défaut, typographie industrielle.
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

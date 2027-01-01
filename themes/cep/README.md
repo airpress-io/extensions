@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Cep" src="apercu.svg" width="480">
 
-Bordeaux profond et vert feuille, empattement classique. Des feuilles de vigne descendent doucement.
+Wine estate, wine shop. Deep burgundy and leaf green, classic serif. Vine leaves drift down.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Bordeaux profond et vert feuille, empattement classique. Des feuilles de vigne d
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

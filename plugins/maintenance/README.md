@@ -1,6 +1,6 @@
-# Mode maintenance
+# Maintenance mode
 
-Affiche une page d'attente pendant des travaux. Vous continuez à voir le site, et les moteurs de recherche savent que c'est temporaire.
+Shows a waiting page during works. You still see the site, and search engines know it is temporary.
 
 | | |
 |---|---|

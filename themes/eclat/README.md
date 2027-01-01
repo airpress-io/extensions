@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Éclat" src="apercu.svg" width="480">
 
-Pierre sombre et ambre cuivré, didone élégant, mode sombre. Des cristaux à facettes flottent dans l'accroche centrée.
+Jeweller, watchmaker. Dark stone and copper amber, elegant Didone, dark mode. Faceted crystals float in the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Pierre sombre et ambre cuivré, didone élégant, mode sombre. Des cristaux à f
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

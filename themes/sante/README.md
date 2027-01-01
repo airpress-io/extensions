@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Santé" src="apercu.svg" width="480">
 
-Bleu clinique et vert apaisant, titres nets en grotesque. La double hélice tourne doucement derrière l'accroche.
+Medical practice, health centre. Clinical blue and calm green, crisp grotesque headings. A double helix turns behind the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Bleu clinique et vert apaisant, titres nets en grotesque. La double hélice tour
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Chantier" src="apercu.svg" width="480">
 
-Ambre chaud et bleu profond, typographie industrielle robuste. Une skyline dense avec de grandes hauteurs évoque le secteur de la construction.
+Building, renovation. Warm amber and deep blue, sturdy industrial type. A dense 3D skyline rises from the ground.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Ambre chaud et bleu profond, typographie industrielle robuste. Une skyline dense
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Source" src="apercu.svg" width="480">
 
-Vert sauge et or végétal, typographie contrasté didone et humanist. La forme organique respire au centre de l'accroche.
+Spa, beauty salon. Sage green and plant gold, Didone with humanist text. An organic shape breathes in the centre.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert sauge et or végétal, typographie contrasté didone et humanist. La forme 
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

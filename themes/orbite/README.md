@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Orbite" src="apercu.svg" width="480">
 
-Indigo et cyan sur fond sombre, header flottant, grotesque épuré. Un champ de points ondulants évoque la donnée en mouvement.
+Start-up, SaaS software. Indigo and cyan on a dark background, floating header, clean grotesque. A waving field of dots suggests data in motion.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Indigo et cyan sur fond sombre, header flottant, grotesque épuré. Un champ de 
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

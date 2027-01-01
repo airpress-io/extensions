@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Souffle" src="apercu.svg" width="480">
 
-Terre cuite et vert mousse, typographie old-style chaleureuse. Les vagues ondulent doucement en fond d'accroche.
+Yoga studio, meditation. Terracotta and moss green, warm old-style type. Waves ripple softly behind the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Terre cuite et vert mousse, typographie old-style chaleureuse. Les vagues ondule
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

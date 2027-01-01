@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Sourire" src="apercu.svg" width="480">
 
-Vert menthe et bleu lumineux, formes douces. Des cristaux géométriques tournent au centre de l'accroche.
+Dental practice. Mint green and bright blue, soft shapes. Geometric crystals turn in the centre of the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert menthe et bleu lumineux, formes douces. Des cristaux géométriques tournen
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

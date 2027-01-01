@@ -1,6 +1,6 @@
 # Newsletter
 
-Inscriptions depuis le site, rédaction dans l'éditeur d'e-mails et envoi à chaque abonné dans sa langue, avec lien de désabonnement.
+Sign-ups from the site, writing in the e-mail editor and sending to each subscriber in their language, with an unsubscribe link.
 
 | | |
 |---|---|

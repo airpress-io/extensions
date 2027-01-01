@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Équilibre" src="apercu.svg" width="480">
 
-Violet doux et vert eau, typographie transitional apaisante. La forme organique respire lentement en fond de page divisée.
+Psychologist, therapist. Soft violet and sea green, calm transitional type. An organic shape breathes slowly.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Violet doux et vert eau, typographie transitional apaisante. La forme organique 
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

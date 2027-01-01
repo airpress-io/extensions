@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Fournil" src="apercu.svg" width="480">
 
-Tons de croûte dorée et de farine, titres à l'ancienne. La farine vole doucement derrière l'accroche.
+Bakery, pastry. Golden crust and flour tones, old-style headings. Flour drifts softly behind the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Tons de croûte dorée et de farine, titres à l'ancienne. La farine vole doucem
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

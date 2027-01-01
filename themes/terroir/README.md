@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Terroir" src="apercu.svg" width="480">
 
-Vert prairie et terre cuite, empattement robuste. Les collines agricoles défilent en split.
+Farm, organic producer, direct sales. Meadow green and terracotta, sturdy serif. Farm hills roll beside the text.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert prairie et terre cuite, empattement robuste. Les collines agricoles défile
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

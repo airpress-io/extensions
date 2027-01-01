@@ -1,6 +1,6 @@
-# Rendez-vous et Google
+# Bookings and Google
 
-Prise de rendez-vous en ligne, avec ou sans Google Agenda, et suivi du site dans Google Search Console.
+Online bookings, with or without Google Calendar, and the site followed in Google Search Console.
 
 | | |
 |---|---|

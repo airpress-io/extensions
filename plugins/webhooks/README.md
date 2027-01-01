@@ -1,6 +1,6 @@
 # Notifications (Slack, Discord, Zapier…)
 
-Prévient un autre service quand un message arrive, qu'un contenu est publié ou que quelqu'un s'abonne.
+Tells another service when a message arrives, content is published or someone subscribes.
 
 | | |
 |---|---|

@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Escale" src="apercu.svg" width="480">
 
-Vert forêt et ocre, didone aéré. Les collines surgissent en arrière-plan derrière le titre centré.
+Hotel, guest house. Forest green and ochre, airy Didone. Hills rise behind the centred title.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert forêt et ocre, didone aéré. Les collines surgissent en arrière-plan der
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

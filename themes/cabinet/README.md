@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Cabinet" src="apercu.svg" width="480">
 
-Marine profond et or tamisé, titres en transitional. Un nœud métallique tourne lentement derrière l'accroche.
+Lawyers, notaries. Deep navy and muted gold, transitional headings. A metal knot turns slowly behind the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Marine profond et or tamisé, titres en transitional. Un nœud métallique tourn
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

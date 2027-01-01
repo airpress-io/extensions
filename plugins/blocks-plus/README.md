@@ -1,6 +1,6 @@
-# Blocs supplémentaires
+# More blocks
 
-Quatre blocs de plus dans l'éditeur : onglets, compte à rebours, frise chronologique et tableau comparatif.
+Four more blocks in the editor: tabs, countdown, timeline and comparison table.
 
 | | |
 |---|---|

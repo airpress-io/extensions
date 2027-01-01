@@ -1,6 +1,6 @@
-# Bulle de questions
+# Question bubble
 
-Une bulle en bas du site qui répond aux questions fréquentes, avec vos propres réponses. Sans IA, sans service extérieur.
+A bubble at the bottom of the site that answers frequent questions with your own answers. No AI, no outside service.
 
 | | |
 |---|---|
@@ -12,6 +12,6 @@ Une bulle en bas du site qui répond aux questions fréquentes, avec vos propres
 
 ### [1.0.0](1.0.0) · 31 December 2026
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

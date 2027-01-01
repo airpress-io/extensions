@@ -1,6 +1,6 @@
-# Statistiques et vérifications
+# Analytics and verification
 
-Plausible, Umami ou Matomo sans cookies, et les balises de vérification de Google, Bing et Pinterest.
+Cookie-free Plausible, Umami or Matomo, and the verification tags of Google, Bing and Pinterest.
 
 | | |
 |---|---|

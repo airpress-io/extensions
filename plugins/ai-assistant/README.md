@@ -1,6 +1,6 @@
-# Assistant IA
+# AI assistant
 
-Traduit le site, rédige des brouillons de pages, d'articles et d'e-mails, complète le référencement. Avec votre propre clé.
+Translates the site, drafts pages, articles and e-mails, and fills in the SEO fields. With your own key.
 
 | | |
 |---|---|

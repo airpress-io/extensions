@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Cap" src="apercu.svg" width="480">
 
-Bleu horizon et rouge feu, géométrique. Le globe tourne en split.
+Travel agency. Horizon blue and fire red, geometric. A globe crossed by routes turns beside the text.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Bleu horizon et rouge feu, géométrique. Le globe tourne en split.
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

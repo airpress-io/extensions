@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Gazette" src="apercu.svg" width="480">
 
-Esprit presse : colonne étroite, titres à empattements, lecture avant tout. Pour un blog ou un magazine.
+Press spirit: narrow column, serif headings, reading first. For a blog or a magazine.
 
 | | |
 |---|---|
@@ -15,6 +15,6 @@ Esprit presse : colonne étroite, titres à empattements, lecture avant tout. Po
 
 ### [1.0.0](1.0.0) · 31 December 2026
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

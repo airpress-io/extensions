@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Couture" src="apercu.svg" width="480">
 
-Noir profond et rouge brique, didone capitales. Le nœud tourne en split.
+Fashion boutique. Deep black and brick red, uppercase Didone. A knot turns beside the text.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Noir profond et rouge brique, didone capitales. Le nœud tourne en split.
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

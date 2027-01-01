@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Focale" src="apercu.svg" width="480">
 
-Presque noir et ambre chaud, mode sombre. Des particules larges et peu nombreuses — effet bokeh — flottent devant l'image en overlay.
+Photographer. Near black and warm amber, dark mode. Large, sparse bokeh particles float over the photo.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Presque noir et ambre chaud, mode sombre. Des particules larges et peu nombreuse
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

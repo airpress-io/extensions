@@ -1,6 +1,6 @@
-# Redirections
+# Redirects
 
-Envoie les anciennes adresses vers les nouvelles, crée la redirection quand vous changez l'adresse d'une page publiée, et liste les liens cassés que vos visiteurs ont suivis.
+Sends old addresses to new ones, creates the redirect when you change the address of a published page, and lists the broken links your visitors followed.
 
 | | |
 |---|---|

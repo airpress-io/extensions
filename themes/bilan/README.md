@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Bilan" src="apercu.svg" width="480">
 
-Vert forêt et bleu nuit, grotesque lisible sur fond légèrement teinté. Des lignes ondulantes traduisent le mouvement des chiffres.
+Accountant, business services. Forest green and night blue, readable grotesque. Waving lines carry the movement of figures.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert forêt et bleu nuit, grotesque lisible sur fond légèrement teinté. Des l
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

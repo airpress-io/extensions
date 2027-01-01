@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Sable" src="apercu.svg" width="480">
 
-Palette chaude et titres à empattements, pour l'artisanat, le soin, l'accueil.
+Warm palette and serif headings, for crafts, care and hospitality.
 
 | | |
 |---|---|
@@ -15,6 +15,6 @@ Palette chaude et titres à empattements, pour l'artisanat, le soin, l'accueil.
 
 ### [2.0.0](2.0.0) · 31 December 2026
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

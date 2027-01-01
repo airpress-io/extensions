@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Comptoir" src="apercu.svg" width="480">
 
-Brun profond et vert ardoise, empattement serré pour les titres. Des bulles remontent dans l'accroche.
+Café, coffee shop, tea room. Deep brown and slate green, tight serif headings. Bubbles rise through the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Brun profond et vert ardoise, empattement serré pour les titres. Des bulles rem
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

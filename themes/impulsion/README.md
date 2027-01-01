@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Impulsion" src="apercu.svg" width="480">
 
-Rouge vif et jaune électrique sur fond sombre. Les lignes ondulantes et rapides évoquent l'énergie et le mouvement.
+Gym, coach. Bright red and electric yellow on a dark background. Fast waving lines carry energy and movement.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Rouge vif et jaune électrique sur fond sombre. Les lignes ondulantes et rapides
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

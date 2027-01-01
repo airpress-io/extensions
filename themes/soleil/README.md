@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Soleil" src="apercu.svg" width="480">
 
-Vert forêt et or chaud, polices géométriques, motif topographique. Les collines survolées avec le soleil symbolisent l'énergie du terrain.
+Solar energy, energy renovation. Forest green and warm gold, geometric fonts. A flight over hills under the sun.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Vert forêt et or chaud, polices géométriques, motif topographique. Les collin
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

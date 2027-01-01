@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Pétale" src="apercu.svg" width="480">
 
-Rose vif et vert forêt, didone avec coins doux. Des pétales tombent en arrière-plan.
+Florist. Bright pink and forest green, Didone with soft corners. Petals fall over the photo.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Rose vif et vert forêt, didone avec coins doux. Des pétales tombent en arrièr
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

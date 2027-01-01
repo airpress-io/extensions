@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Ciseaux" src="apercu.svg" width="480">
 
-Noir profond et bordeaux vif, géométrique et précis. Les paillettes scintillent en overlay sur l'accroche.
+Hair salon, barber. Deep black and bright burgundy, precise geometric type. Glitter sparkles over the photo.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Noir profond et bordeaux vif, géométrique et précis. Les paillettes scintille
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

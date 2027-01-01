@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Alliance" src="apercu.svg" width="480">
 
-Or pâle et rose pivoine, didone élégant. Les anneaux défilent en centre.
+Wedding planner, events. Pale gold and peony pink, elegant Didone. Rings turn in the centre.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Or pâle et rose pivoine, didone élégant. Les anneaux défilent en centre.
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

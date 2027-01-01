@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Adresse" src="apercu.svg" width="480">
 
-Bleu canard et brique terracotta, polices géométriques. La skyline animée cadre la recherche du bien idéal.
+Real estate agency. Teal and terracotta, geometric fonts. An animated 3D skyline frames the search for the right home.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Bleu canard et brique terracotta, polices géométriques. La skyline animée cad
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

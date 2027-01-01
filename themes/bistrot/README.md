@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Bistrot" src="apercu.svg" width="480">
 
-Rouge bordeaux et cuivre, titres élégants. Des braises montent doucement derrière l'accroche.
+Restaurant, brasserie. Burgundy and copper, elegant headings. Embers rise softly behind the hero.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Rouge bordeaux et cuivre, titres élégants. Des braises montent doucement derri
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)

@@ -2,7 +2,7 @@
 
 <img alt="Light and dark preview of Savoirs" src="apercu.svg" width="480">
 
-Bleu profond et orange vif, formes rondes et accueillantes. Des formes géométriques flottent doucement en fond de page.
+School, training, tutoring. Deep blue and bright orange, round and friendly shapes. Simple 3D shapes float in the background.
 
 | | |
 |---|---|
@@ -16,6 +16,6 @@ Bleu profond et orange vif, formes rondes et accueillantes. Des formes géométr
 
 ### [1.0.0](1.0.0) · 1 January 2027
 
-Première version au catalogue.
+First version in the catalogue.
 
 [The whole catalogue](../../README.md)
