@@ -7,7 +7,7 @@
 
 <h1>Plugins and themes</h1>
 
-<p>The official catalogue of AirPress, built and signed. AirPress itself speaks 7 languages.</p>
+<p>The official catalogue of AirPress, built and signed. AirPress itself speaks 47 languages.</p>
 
 <p><img alt="plugins 10" src="https://img.shields.io/badge/plugins-10-4d7c0f?style=flat-square&labelColor=111111"> <img alt="themes 34" src="https://img.shields.io/badge/themes-34-4d7c0f?style=flat-square&labelColor=111111"> <img alt="signature Ed25519" src="https://img.shields.io/badge/signature-Ed25519-4d7c0f?style=flat-square&labelColor=111111"></p>
 
