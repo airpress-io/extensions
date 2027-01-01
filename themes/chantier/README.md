@@ -9,7 +9,7 @@ Building, renovation. Warm amber and deep blue, sturdy industrial type. A dense 
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Chantier, Cartes en relief — Chantier |
+| Blocks added | 3D hero — Chantier, Relief cards — Chantier |
 | Download | [chantier.zip](latest/chantier.zip) (1.0 MB) |
 
 ## What's new

@@ -9,7 +9,7 @@ School, training, tutoring. Deep blue and bright orange, round and friendly shap
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Savoirs, Cartes en relief — Savoirs |
+| Blocks added | 3D hero — Savoirs, Relief cards — Savoirs |
 | Download | [savoirs.zip](latest/savoirs.zip) (301 KB) |
 
 ## What's new

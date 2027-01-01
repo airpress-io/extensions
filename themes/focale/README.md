@@ -9,7 +9,7 @@ Photographer. Near black and warm amber, dark mode. Large, sparse bokeh particle
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Focale, Cartes en relief — Focale |
+| Blocks added | 3D hero — Focale, Relief cards — Focale |
 | Download | [focale.zip](latest/focale.zip) (233 KB) |
 
 ## What's new

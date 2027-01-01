@@ -9,7 +9,7 @@ Gym, coach. Bright red and electric yellow on a dark background. Fast waving lin
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Impulsion, Cartes en relief — Impulsion |
+| Blocks added | 3D hero — Impulsion, Relief cards — Impulsion |
 | Download | [impulsion.zip](latest/impulsion.zip) (340 KB) |
 
 ## What's new

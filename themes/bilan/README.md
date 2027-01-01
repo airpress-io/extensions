@@ -9,7 +9,7 @@ Accountant, business services. Forest green and night blue, readable grotesque. 
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Bilan, Cartes en relief — Bilan |
+| Blocks added | 3D hero — Bilan, Relief cards — Bilan |
 | Download | [bilan.zip](latest/bilan.zip) (377 KB) |
 
 ## What's new

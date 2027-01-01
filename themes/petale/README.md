@@ -9,7 +9,7 @@ Florist. Bright pink and forest green, Didone with soft corners. Petals fall ove
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Pétale, Cartes en relief — Pétale |
+| Blocks added | 3D hero — Pétale, Relief cards — Pétale |
 | Download | [petale.zip](latest/petale.zip) (900 KB) |
 
 ## What's new

@@ -9,7 +9,7 @@ Yoga studio, meditation. Terracotta and moss green, warm old-style type. Waves r
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Souffle, Cartes en relief — Souffle |
+| Blocks added | 3D hero — Souffle, Relief cards — Souffle |
 | Download | [souffle.zip](latest/souffle.zip) (226 KB) |
 
 ## What's new

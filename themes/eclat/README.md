@@ -9,7 +9,7 @@ Jeweller, watchmaker. Dark stone and copper amber, elegant Didone, dark mode. Fa
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Éclat, Cartes en relief — Éclat |
+| Blocks added | 3D hero — Éclat, Relief cards — Éclat |
 | Download | [eclat.zip](latest/eclat.zip) (319 KB) |
 
 ## What's new

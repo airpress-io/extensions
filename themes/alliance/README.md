@@ -9,7 +9,7 @@ Wedding planner, events. Pale gold and peony pink, elegant Didone. Rings turn in
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Alliance, Cartes en relief — Alliance |
+| Blocks added | 3D hero — Alliance, Relief cards — Alliance |
 | Download | [alliance.zip](latest/alliance.zip) (501 KB) |
 
 ## What's new

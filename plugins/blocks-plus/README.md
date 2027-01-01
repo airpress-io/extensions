@@ -6,7 +6,7 @@ Four more blocks in the editor: tabs, countdown, timeline and comparison table.
 |---|---|
 | Version | 1.1.0, released 31 December 2026 |
 | Requires | AirPress >=2.3.0 |
-| Blocks added | Onglets, Compte à rebours, Frise chronologique, Tableau comparatif |
+| Blocks added | Tabs, Countdown, Timeline, Comparison table |
 | Download | [blocks-plus.zip](latest/blocks-plus.zip) (4 KB) |
 
 ## What's new

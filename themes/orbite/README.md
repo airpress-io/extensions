@@ -9,7 +9,7 @@ Start-up, SaaS software. Indigo and cyan on a dark background, floating header, 
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Orbite, Cartes en relief — Orbite |
+| Blocks added | 3D hero — Orbite, Relief cards — Orbite |
 | Download | [orbite.zip](latest/orbite.zip) (428 KB) |
 
 ## What's new

@@ -9,7 +9,7 @@ Bakery, pastry. Golden crust and flour tones, old-style headings. Flour drifts s
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Fournil, Cartes en relief — Fournil |
+| Blocks added | 3D hero — Fournil, Relief cards — Fournil |
 | Download | [fournil.zip](latest/fournil.zip) (395 KB) |
 
 ## What's new

@@ -9,7 +9,7 @@ Hotel, guest house. Forest green and ochre, airy Didone. Hills rise behind the c
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Escale, Cartes en relief — Escale |
+| Blocks added | 3D hero — Escale, Relief cards — Escale |
 | Download | [escale.zip](latest/escale.zip) (603 KB) |
 
 ## What's new

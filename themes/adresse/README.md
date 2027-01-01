@@ -9,7 +9,7 @@ Real estate agency. Teal and terracotta, geometric fonts. An animated 3D skyline
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Adresse, Cartes en relief — Adresse |
+| Blocks added | 3D hero — Adresse, Relief cards — Adresse |
 | Download | [adresse.zip](latest/adresse.zip) (395 KB) |
 
 ## What's new

@@ -9,7 +9,7 @@ Hair salon, barber. Deep black and bright burgundy, precise geometric type. Glit
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Ciseaux, Cartes en relief — Ciseaux |
+| Blocks added | 3D hero — Ciseaux, Relief cards — Ciseaux |
 | Download | [ciseaux.zip](latest/ciseaux.zip) (317 KB) |
 
 ## What's new

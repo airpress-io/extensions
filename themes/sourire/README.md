@@ -9,7 +9,7 @@ Dental practice. Mint green and bright blue, soft shapes. Geometric crystals tur
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Sourire, Cartes en relief — Sourire |
+| Blocks added | 3D hero — Sourire, Relief cards — Sourire |
 | Download | [sourire.zip](latest/sourire.zip) (334 KB) |
 
 ## What's new

@@ -9,7 +9,7 @@ Medical practice, health centre. Clinical blue and calm green, crisp grotesque h
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Santé, Cartes en relief — Santé |
+| Blocks added | 3D hero — Santé, Relief cards — Santé |
 | Download | [sante.zip](latest/sante.zip) (251 KB) |
 
 ## What's new

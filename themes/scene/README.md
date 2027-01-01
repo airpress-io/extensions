@@ -9,7 +9,7 @@ Concert hall, festival. Electric violet and fuchsia on a dark background. Lines 
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Scène, Cartes en relief — Scène |
+| Blocks added | 3D hero — Scène, Relief cards — Scène |
 | Download | [scene.zip](latest/scene.zip) (428 KB) |
 
 ## What's new

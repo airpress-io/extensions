@@ -9,7 +9,7 @@ Psychologist, therapist. Soft violet and sea green, calm transitional type. An o
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Équilibre, Cartes en relief — Équilibre |
+| Blocks added | 3D hero — Équilibre, Relief cards — Équilibre |
 | Download | [equilibre.zip](latest/equilibre.zip) (257 KB) |
 
 ## What's new

@@ -9,7 +9,7 @@ Wine estate, wine shop. Deep burgundy and leaf green, classic serif. Vine leaves
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Cep, Cartes en relief — Cep |
+| Blocks added | 3D hero — Cep, Relief cards — Cep |
 | Download | [cep.zip](latest/cep.zip) (550 KB) |
 
 ## What's new

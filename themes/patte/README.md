@@ -9,7 +9,7 @@ Veterinary clinic. Forest green and terracotta, rounded shapes. Soft bubbles ris
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Patte, Cartes en relief — Patte |
+| Blocks added | 3D hero — Patte, Relief cards — Patte |
 | Download | [patte.zip](latest/patte.zip) (327 KB) |
 
 ## What's new

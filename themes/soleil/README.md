@@ -9,7 +9,7 @@ Solar energy, energy renovation. Forest green and warm gold, geometric fonts. A 
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Soleil, Cartes en relief — Soleil |
+| Blocks added | 3D hero — Soleil, Relief cards — Soleil |
 | Download | [soleil.zip](latest/soleil.zip) (584 KB) |
 
 ## What's new

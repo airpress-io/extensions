@@ -9,7 +9,7 @@ Fashion boutique. Deep black and brick red, uppercase Didone. A knot turns besid
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Couture, Cartes en relief — Couture |
+| Blocks added | 3D hero — Couture, Relief cards — Couture |
 | Download | [couture.zip](latest/couture.zip) (563 KB) |
 
 ## What's new

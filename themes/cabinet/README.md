@@ -9,7 +9,7 @@ Lawyers, notaries. Deep navy and muted gold, transitional headings. A metal knot
 | Version | 1.0.0, released 1 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
-| Blocks added | Accroche 3D — Cabinet, Cartes en relief — Cabinet |
+| Blocks added | 3D hero — Cabinet, Relief cards — Cabinet |
 | Download | [cabinet.zip](latest/cabinet.zip) (522 KB) |
 
 ## What's new
