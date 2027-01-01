@@ -1,0 +1,20 @@
+{
+  "plugins": [
+    "ai-assistant-1.0.1",
+    "announcement-bar-1.0.1",
+    "blocks-plus-1.1.0",
+    "chatbot-1.0.0",
+    "google-services-1.2.1",
+    "head-tags-1.0.1",
+    "maintenance-1.0.1",
+    "newsletter-1.2.0",
+    "redirects-1.0.1",
+    "webhooks-1.0.1"
+  ],
+  "themes": [
+    "default-2.0.0",
+    "gazette-1.0.0",
+    "sable-2.0.0",
+    "studio-1.0.0"
+  ]
+}
