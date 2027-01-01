@@ -4,15 +4,15 @@ Envoie les anciennes adresses vers les nouvelles, crée la redirection quand vou
 
 | | |
 |---|---|
-| Version | 1.0.1, du 1 janvier 2027 |
-| Demande | AirPress >=2.0.0 |
-| Télécharger | [redirects.zip](latest/redirects.zip) (5 Ko) |
+| Version | 1.0.1, released 1 January 2027 |
+| Requires | AirPress >=2.0.0 |
+| Download | [redirects.zip](latest/redirects.zip) (5 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.1](1.0.1) · 1 janvier 2027
+### [1.0.1](1.0.1) · 1 January 2027
 
 - Sécurité : une adresse fabriquée ne peut plus bloquer le site. À installer dès que possible
 - Un agent a besoin du droit « admin » pour changer les redirections
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

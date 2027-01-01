@@ -4,14 +4,14 @@ Une bulle en bas du site qui répond aux questions fréquentes, avec vos propres
 
 | | |
 |---|---|
-| Version | 1.0.0, du 31 décembre 2026 |
-| Demande | AirPress >=2.0.0 |
-| Télécharger | [chatbot.zip](latest/chatbot.zip) (3 Ko) |
+| Version | 1.0.0, released 31 December 2026 |
+| Requires | AirPress >=2.0.0 |
+| Download | [chatbot.zip](latest/chatbot.zip) (3 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.0](1.0.0) · 31 décembre 2026
+### [1.0.0](1.0.0) · 31 December 2026
 
 Première version au catalogue.
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

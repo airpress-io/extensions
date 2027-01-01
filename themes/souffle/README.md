@@ -1,21 +1,21 @@
 # Souffle
 
-<img alt="Aperçu clair et sombre de Souffle" src="apercu.svg" width="480">
+<img alt="Light and dark preview of Souffle" src="apercu.svg" width="480">
 
 Terre cuite et vert mousse, typographie old-style chaleureuse. Les vagues ondulent doucement en fond d'accroche.
 
 | | |
 |---|---|
-| Version | 1.0.0, du 1 janvier 2027 |
-| Demande | AirPress >=2.3.0 |
-| Basé sur | [default](../default) |
-| Blocs ajoutés | Accroche 3D — Souffle, Cartes en relief — Souffle |
-| Télécharger | [souffle.zip](latest/souffle.zip) (226 Ko) |
+| Version | 1.0.0, released 1 January 2027 |
+| Requires | AirPress >=2.3.0 |
+| Based on | [default](../default) |
+| Blocks added | Accroche 3D — Souffle, Cartes en relief — Souffle |
+| Download | [souffle.zip](latest/souffle.zip) (226 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.0](1.0.0) · 1 janvier 2027
+### [1.0.0](1.0.0) · 1 January 2027
 
 Première version au catalogue.
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

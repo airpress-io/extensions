@@ -4,16 +4,16 @@ Quatre blocs de plus dans l'éditeur : onglets, compte à rebours, frise chronol
 
 | | |
 |---|---|
-| Version | 1.1.0, du 31 décembre 2026 |
-| Demande | AirPress >=2.3.0 |
-| Blocs ajoutés | Onglets, Compte à rebours, Frise chronologique, Tableau comparatif |
-| Télécharger | [blocks-plus.zip](latest/blocks-plus.zip) (4 Ko) |
+| Version | 1.1.0, released 31 December 2026 |
+| Requires | AirPress >=2.3.0 |
+| Blocks added | Onglets, Compte à rebours, Frise chronologique, Tableau comparatif |
+| Download | [blocks-plus.zip](latest/blocks-plus.zip) (4 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.1.0](1.1.0) · 31 décembre 2026
+### [1.1.0](1.1.0) · 31 December 2026
 
 - Boutons, cartes et sections prennent l'allure du thème
 - Code court [jours-restants date="2030-01-01"]
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

@@ -1,21 +1,21 @@
 # Éclat
 
-<img alt="Aperçu clair et sombre de Éclat" src="apercu.svg" width="480">
+<img alt="Light and dark preview of Éclat" src="apercu.svg" width="480">
 
 Pierre sombre et ambre cuivré, didone élégant, mode sombre. Des cristaux à facettes flottent dans l'accroche centrée.
 
 | | |
 |---|---|
-| Version | 1.0.0, du 1 janvier 2027 |
-| Demande | AirPress >=2.3.0 |
-| Basé sur | [default](../default) |
-| Blocs ajoutés | Accroche 3D — Éclat, Cartes en relief — Éclat |
-| Télécharger | [eclat.zip](latest/eclat.zip) (319 Ko) |
+| Version | 1.0.0, released 1 January 2027 |
+| Requires | AirPress >=2.3.0 |
+| Based on | [default](../default) |
+| Blocks added | Accroche 3D — Éclat, Cartes en relief — Éclat |
+| Download | [eclat.zip](latest/eclat.zip) (319 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.0](1.0.0) · 1 janvier 2027
+### [1.0.0](1.0.0) · 1 January 2027
 
 Première version au catalogue.
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

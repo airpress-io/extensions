@@ -1,21 +1,21 @@
 # Fournil
 
-<img alt="Aperçu clair et sombre de Fournil" src="apercu.svg" width="480">
+<img alt="Light and dark preview of Fournil" src="apercu.svg" width="480">
 
 Tons de croûte dorée et de farine, titres à l'ancienne. La farine vole doucement derrière l'accroche.
 
 | | |
 |---|---|
-| Version | 1.0.0, du 1 janvier 2027 |
-| Demande | AirPress >=2.3.0 |
-| Basé sur | [default](../default) |
-| Blocs ajoutés | Accroche 3D — Fournil, Cartes en relief — Fournil |
-| Télécharger | [fournil.zip](latest/fournil.zip) (395 Ko) |
+| Version | 1.0.0, released 1 January 2027 |
+| Requires | AirPress >=2.3.0 |
+| Based on | [default](../default) |
+| Blocks added | Accroche 3D — Fournil, Cartes en relief — Fournil |
+| Download | [fournil.zip](latest/fournil.zip) (395 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.0](1.0.0) · 1 janvier 2027
+### [1.0.0](1.0.0) · 1 January 2027
 
 Première version au catalogue.
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

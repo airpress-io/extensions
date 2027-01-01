@@ -1,21 +1,21 @@
 # Terroir
 
-<img alt="Aperçu clair et sombre de Terroir" src="apercu.svg" width="480">
+<img alt="Light and dark preview of Terroir" src="apercu.svg" width="480">
 
 Vert prairie et terre cuite, empattement robuste. Les collines agricoles défilent en split.
 
 | | |
 |---|---|
-| Version | 1.0.0, du 1 janvier 2027 |
-| Demande | AirPress >=2.3.0 |
-| Basé sur | [default](../default) |
-| Blocs ajoutés | Accroche 3D — Terroir, Cartes en relief — Terroir |
-| Télécharger | [terroir.zip](latest/terroir.zip) (489 Ko) |
+| Version | 1.0.0, released 1 January 2027 |
+| Requires | AirPress >=2.3.0 |
+| Based on | [default](../default) |
+| Blocks added | Accroche 3D — Terroir, Cartes en relief — Terroir |
+| Download | [terroir.zip](latest/terroir.zip) (489 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.0](1.0.0) · 1 janvier 2027
+### [1.0.0](1.0.0) · 1 January 2027
 
 Première version au catalogue.
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)

@@ -4,14 +4,14 @@ Plausible, Umami ou Matomo sans cookies, et les balises de vérification de Goog
 
 | | |
 |---|---|
-| Version | 1.0.1, du 1 janvier 2027 |
-| Demande | AirPress >=2.0.0 |
-| Télécharger | [head-tags.zip](latest/head-tags.zip) (2 Ko) |
+| Version | 1.0.1, released 1 January 2027 |
+| Requires | AirPress >=2.0.0 |
+| Download | [head-tags.zip](latest/head-tags.zip) (2 KB) |
 
-## Nouveautés
+## What's new
 
-### [1.0.1](1.0.1) · 1 janvier 2027
+### [1.0.1](1.0.1) · 1 January 2027
 
 - Sécurité : seul un administrateur choisit l'outil de mesure et son adresse
 
-[Tout le catalogue](../../README.md)
+[The whole catalogue](../../README.md)
