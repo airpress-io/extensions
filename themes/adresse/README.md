@@ -6,13 +6,17 @@ A whole neighbourhood drawn in relief where every property for sale lights up, p
 
 | | |
 |---|---|
-| Version | 2.0.0, released 2 January 2027 |
+| Version | 2.0.1, released 2 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
 | Blocks added | Le plan du quartier, Biens à vendre et à louer, La maison en coupe, en 3D, Le quartier à pied, Estimation en trois curseurs, Visite sur plan, Le canapé passe-t-il ?, Calendrier d'une vente, Honoraires, Plaque de rue, L'agence |
 | Download | [adresse.zip](latest/adresse.zip) (5.0 MB) |
 
 ## What's new
+
+### [2.0.1](2.0.1) · 2 January 2027
+
+- Display fixed in Safari and on 1280 px screens.
 
 ### [2.0.0](2.0.0) · 2 January 2027
 

@@ -6,13 +6,17 @@ A festival poster that makes noise: letters that rise with the volume, a wall of
 
 | | |
 |---|---|
-| Version | 2.0.0, released 2 January 2027 |
+| Version | 2.0.1, released 2 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
 | Blocks added | Affiche du festival, Rubans de scotch, Les noms à l'affiche, La nuit, heure par heure, Programme par scène et par heure, Boîte à rythmes, Billets à souche, Titre de page, Cassette, face A et face B, Consignes au mégaphone, Plan du site, Venir, et surtout repartir |
 | Download | [scene.zip](latest/scene.zip) (3.0 MB) |
 
 ## What's new
+
+### [2.0.1](2.0.1) · 2 January 2027
+
+- Display fixed in Safari and on 1280 px screens.
 
 ### [2.0.0](2.0.0) · 2 January 2027
 

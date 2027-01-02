@@ -6,13 +6,17 @@ A ring to turn by hand, with a choice of metal and stone. A dark window lit with
 
 | | |
 |---|---|
-| Version | 2.0.0, released 2 January 2027 |
+| Version | 2.0.1, released 2 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
 | Blocks added | La bague à tourner, La vitrine qu'on éclaire, Gravure en direct, Les gestes de l'atelier, La pierre de chaque mois, Du croquis à la bague, Mesurer sa taille de doigt, Horlogerie et réparations, Grande photo et quelques mots, Titre de page, Horaires et adresse, Choisir un rendez-vous |
 | Download | [eclat.zip](latest/eclat.zip) (3.0 MB) |
 
 ## What's new
+
+### [2.0.1](2.0.1) · 2 January 2027
+
+- Display fixed in Safari and on 1280 px screens.
 
 ### [2.0.0](2.0.0) · 2 January 2027
 

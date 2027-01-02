@@ -6,13 +6,17 @@ A corridor, five doors, and a line on the floor that leads to the right one. Shu
 
 | | |
 |---|---|
-| Version | 2.0.0, released 2 January 2027 |
+| Version | 2.0.1, released 2 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
 | Blocks added | Le couloir : deux choix, une porte, Numéros d'urgence, La façade : qui est là aujourd'hui, Le cabas : quoi apporter, De zéro à dix : une fiche à montrer, Le pilulier : quand renouveler, Grande photo et phrase, Qui paie quoi, pièce par pièce, Arriver : la rue jusqu'à la porte, Le fil d'une visite, L'accueil et sa sonnette, Titre de page |
 | Download | [sante.zip](latest/sante.zip) (1.9 MB) |
 
 ## What's new
+
+### [2.0.1](2.0.1) · 2 January 2027
+
+- Display fixed in Safari and on 1280 px screens.
 
 ### [2.0.0](2.0.0) · 2 January 2027
 

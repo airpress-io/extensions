@@ -6,13 +6,17 @@ Money flows through a machine of glass and brass: turn the valves, the bath fill
 
 | | |
 |---|---|
-| Version | 2.0.0, released 2 January 2027 |
+| Version | 2.0.1, released 2 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
 | Blocks added | La machine à argent, Le courrier traduit, Météo des échéances, Le statut, choisi par un bernard-l'ermite, Le tarif, à hauteur de girafe, Le grand livre des missions, La pièce coupée en parts, On lit tout (ordinateur 3D), L'équipe, par tasse, Changer de comptable, en quatre cases, Horaires et adresse, sur un ticket, Titre de page |
 | Download | [bilan.zip](latest/bilan.zip) (2.0 MB) |
 
 ## What's new
+
+### [2.0.1](2.0.1) · 2 January 2027
+
+- Display fixed in Safari and on 1280 px screens.
 
 ### [2.0.0](2.0.0) · 2 January 2027
 

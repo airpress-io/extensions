@@ -6,13 +6,17 @@ A 3D bottle travels down the page and stops at each wine, in front of the vineya
 
 | | |
 |---|---|
-| Version | 2.0.0, released 2 January 2027 |
+| Version | 2.0.1, released 2 January 2027 |
 | Requires | AirPress >=2.3.0 |
 | Based on | [default](../default) |
 | Blocks added | La bouteille qui descend, Parcelles en courbes de niveau, À table, Quand ouvrir ?, La caisse à remplir, La caisse choisie, L'élevage, mois après mois, Visites en volets, Caveau, Récit en grandes photos, Photo et phrase, Ouverture de page |
 | Download | [cep.zip](latest/cep.zip) (5.8 MB) |
 
 ## What's new
+
+### [2.0.1](2.0.1) · 2 January 2027
+
+- Display fixed in Safari and on 1280 px screens.
 
 ### [2.0.0](2.0.0) · 2 January 2027
 
