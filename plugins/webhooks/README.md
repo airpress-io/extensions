@@ -4,11 +4,16 @@ Tells another service when a message arrives, content is published or someone su
 
 | | |
 |---|---|
-| Version | 1.0.1, released 1 January 2027 |
-| Requires | AirPress >=2.0.0 |
-| Download | [webhooks.zip](latest/webhooks.zip) (4 KB) |
+| Version | 1.2.0, released 2 January 2027 |
+| Requires | AirPress >=2.4.0 |
+| Download | [webhooks.zip](latest/webhooks.zip) (78 KB) |
 
 ## What's new
+
+### [1.2.0](1.2.0) · 2 January 2027
+
+- Translated into 47 languages, administration included
+- Also notifies when a form receives an answer
 
 ### [1.0.1](1.0.1) · 1 January 2027
 

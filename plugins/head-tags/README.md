@@ -4,11 +4,15 @@ Cookie-free Plausible, Umami or Matomo, and the verification tags of Google, Bin
 
 | | |
 |---|---|
-| Version | 1.0.1, released 1 January 2027 |
-| Requires | AirPress >=2.0.0 |
-| Download | [head-tags.zip](latest/head-tags.zip) (2 KB) |
+| Version | 1.1.0, released 2 January 2027 |
+| Requires | AirPress >=2.4.0 |
+| Download | [head-tags.zip](latest/head-tags.zip) (36 KB) |
 
 ## What's new
+
+### [1.1.0](1.1.0) · 2 January 2027
+
+- Translated into 47 languages, administration included
 
 ### [1.0.1](1.0.1) · 1 January 2027
 

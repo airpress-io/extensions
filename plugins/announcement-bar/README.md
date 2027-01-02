@@ -4,12 +4,16 @@ Shows a message at the bottom of the site and counts the clicks. An example plug
 
 | | |
 |---|---|
-| Version | 1.0.1, released 1 January 2027 |
-| Requires | AirPress undefined |
+| Version | 1.1.0, released 2 January 2027 |
+| Requires | AirPress >=2.4.0 |
 | Blocks added | Announcement |
-| Download | [announcement-bar.zip](latest/announcement-bar.zip) (2 KB) |
+| Download | [announcement-bar.zip](latest/announcement-bar.zip) (41 KB) |
 
 ## What's new
+
+### [1.1.0](1.1.0) · 2 January 2027
+
+- Translated into 47 languages, administration included
 
 ### [1.0.1](1.0.1) · 1 January 2027
 

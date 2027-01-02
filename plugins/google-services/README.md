@@ -4,12 +4,16 @@ Online bookings, with or without Google Calendar, and the site followed in Googl
 
 | | |
 |---|---|
-| Version | 1.2.1, released 1 January 2027 |
-| Requires | AirPress >=2.3.0 |
+| Version | 1.3.0, released 2 January 2027 |
+| Requires | AirPress >=2.4.0 |
 | Blocks added | Booking, Client area |
-| Download | [google-services.zip](latest/google-services.zip) (16 KB) |
+| Download | [google-services.zip](latest/google-services.zip) (194 KB) |
 
 ## What's new
+
+### [1.3.0](1.3.0) · 2 January 2027
+
+- Translated into 47 languages, administration included
 
 ### [1.2.1](1.2.1) · 1 January 2027
 
